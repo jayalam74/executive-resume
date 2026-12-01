@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Jaime Ayala Morales"
+description = "Static executive visual resume with light and dark mode and a local fact-based Ambassador assistant. Plain HTML, CSS and JavaScript, suitable for GitHub Pages; no backend or API keys."
+version = "1.0.0"
+id = "artifacts/executive-resume"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18757
+
+[services.development]
+run = "pnpm --filter @workspace/executive-resume run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/executive-resume", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/executive-resume/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18757"
+BASE_PATH = "/"

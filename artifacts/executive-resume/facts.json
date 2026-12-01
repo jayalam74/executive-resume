@@ -1,0 +1,165 @@
+{
+  "policies": {
+    "unknown": "I don't have verified information about that.",
+    "compensation": "I can't discuss salary or compensation.",
+    "compensationSource": "Ambassador policy"
+  },
+  "facts": [
+    {
+      "id": "overview",
+      "source": "Executive profile · Overview",
+      "keywords": ["experience", "career overview", "summary", "background", "energy transition", "industrial development", "target role", "gm", "vp"],
+      "answer": "Jaime Ayala Morales is a Global Energy Transition & Industrial Development Executive targeting GM/VP-level roles. He has 25+ years leading chemical, energy and infrastructure businesses; USD $1 B+ of energy infrastructure delivered; and 2+ GWp of renewables engineered to ready-to-build."
+    },
+    {
+      "id": "locations",
+      "source": "Executive profile · Location and citizenship",
+      "keywords": ["based", "location", "live", "city", "florence", "citizen", "citizenship", "mexican", "italian", "nationality"],
+      "answer": "Jaime Ayala Morales is based in Mexico City and Florence, Italy, and is a Mexican and Italian (EU) citizen."
+    },
+    {
+      "id": "mobility",
+      "source": "Executive profile · Work authorization and mobility",
+      "keywords": ["work authorization", "work in the eu", "authorized", "sponsorship", "relocation", "relocate", "europe", "eu work", "travel", "mobility"],
+      "answer": "Authorized to work in the EU without sponsorship; open to relocation within Europe; available for up to 30% travel."
+    },
+    {
+      "id": "solar-delivered",
+      "source": "Three things to remember · Energy infrastructure",
+      "keywords": ["solar", "renewables", "epc", "turnkey", "80 mwp", "96 m", "delivered", "financial close", "infrastructure"],
+      "answer": "Energy infrastructure experience includes 80 MWp of solar PV delivered EPC turnkey (USD $96 M), 320 MWp taken to ready-to-build, and 2+ GWp engineered. Total energy infrastructure delivered: USD $1 B+."
+    },
+    {
+      "id": "ready-to-build",
+      "source": "Three things to remember · Renewable development",
+      "keywords": ["ready to build", "ready-to-build", "rtb", "320", "2 gwp", "2+ gwp", "engineered", "engineering renewables"],
+      "answer": "320 MWp were taken to ready-to-build and 2+ GWp of renewables were engineered to ready-to-build."
+    },
+    {
+      "id": "sojitz-advisory",
+      "source": "Three things to remember · Sojitz advisory mandate",
+      "keywords": ["348", "advised", "advisory", "advice", "secure execution", "protect", "built sojitz", "sojitz project"],
+      "answer": "For the 348 MWp project, Transmantein ADVISED Sojitz to secure execution and protect its interests. This was an advisory mandate, not a project built by Transmantein."
+    },
+    {
+      "id": "integrated-operation",
+      "source": "Three things to remember · Industria del Alcali (Vitro)",
+      "keywords": ["p&l", "profit and loss", "mine to customer", "2000", "2,000", "222", "integrated operation", "headcount", "people", "otif", "ebitda", "167"],
+      "answer": "At Industria del Alcali (Vitro), Jaime led a ~2,000-person integrated operation with USD $222 M/yr indirect P&L. Sales increased 167% over nine years with over 40% EBITDA on a business-unit basis. His operating record includes 100% OTIF."
+    },
+    {
+      "id": "sojitz-portfolio",
+      "source": "Three things to remember · Sojitz portfolio",
+      "keywords": ["sojitz", "portfolio", "500", "800", "60%", "commercial strategy", "petrochemical", "5.2", "evangelist", "global new leaders"],
+      "answer": "At Sojitz Corporation (2009–2014), Jaime was Executive Director, Chemicals, Specialities and Luxury Products, and also Chief Evangelist Officer. The portfolio grew from USD $500 M to ~USD $800 M (+60%). His record includes the commercial strategy for a USD $5.2 B petrochemical complex and participation in the first Global New Leaders Development generation."
+    },
+    {
+      "id": "aniq",
+      "source": "Industry leadership · ANIQ",
+      "keywords": ["aniq", "chemical industry board", "13 years", "chapters"],
+      "answer": "Jaime served 13 years on the ANIQ board, including President and Vice President roles in chapters."
+    },
+    {
+      "id": "amexgas",
+      "source": "Executive record · AmexGas",
+      "keywords": ["amexgas", "representation", "48%", "40%", "president ceo"],
+      "answer": "Jaime was AmexGas Board Member, President and CEO in 2018. Industry representation increased from 40% to 48%."
+    },
+    {
+      "id": "security-study",
+      "source": "Industry leadership · National Energy Security Study",
+      "keywords": ["security", "study", "316", "roadmap", "government", "capital", "private sector", "private-sector"],
+      "answer": "Jaime led the private-sector National Energy Security Study, a ~USD $316 B infrastructure roadmap."
+    },
+    {
+      "id": "recognition",
+      "source": "Industry leadership · 2018 recognition",
+      "keywords": ["recognition", "award", "influential", "10 leaders", "mexican energy"],
+      "answer": "Jaime was named among the 10 most influential leaders in Mexican energy in 2018."
+    },
+    {
+      "id": "wbcsd",
+      "source": "Industry leadership · WBCSD Mexico",
+      "keywords": ["wbcsd", "cespedes", "sustainability board"],
+      "answer": "Jaime served on the WBCSD Mexico (CESPEDES) board."
+    },
+    {
+      "id": "transmantein-current",
+      "source": "Executive record · Transmantein, 2017–present",
+      "keywords": ["transmantein", "current role", "president", "business unit leader", "230", "revenue"],
+      "answer": "Jaime has been Transmantein President and Business Unit Leader since 2017. His record includes revenue growth of +230% annual, founding Genki Midstream (20% owned), and Industry 4.0 traceability with 60%+ operational savings."
+    },
+    {
+      "id": "genki",
+      "source": "Executive record · Genki Midstream",
+      "keywords": ["genki", "midstream", "lpg", "trains", "236", "brownsville", "maritime", "20%", "ownership", "port"],
+      "answer": "Jaime founded Genki Midstream, a 20%-owned LPG platform that grew 236% in one year. It runs 3 LPG unit trains per month and is targeting 7 via a maritime port in Brownsville, TX."
+    },
+    {
+      "id": "traceability",
+      "source": "Executive record · Industry 4.0",
+      "keywords": ["industry 4", "traceability", "digital", "operational savings", "60%+"],
+      "answer": "At Transmantein, Industry 4.0 traceability delivered 60%+ operational savings."
+    },
+    {
+      "id": "practitioners",
+      "source": "Figures · Transmantein capabilities",
+      "keywords": ["consultants", "practitioners", "team", "50+", "200+", "engineering consultants", "capacity"],
+      "answer": "Transmantein has 50+ engineering consultants and 200+ EPC and turnkey practitioners."
+    },
+    {
+      "id": "teaching",
+      "source": "Executive record · Tecnologico de Monterrey, 2022–present",
+      "keywords": ["professor", "teaching", "teach", "adjunct", "courses", "competitiveness", "negotiation", "service development"],
+      "answer": "Since 2022, Jaime has been Adjunct Professor at the Business School, Tecnologico de Monterrey, teaching International Competitiveness, Negotiation Across Cultures, and International Service Development."
+    },
+    {
+      "id": "hylman",
+      "source": "Executive record · Hylman",
+      "keywords": ["hylman", "managing partner", "2022 2025"],
+      "answer": "Jaime was Managing Partner at Hylman from 2022 to 2025."
+    },
+    {
+      "id": "transmantein-development",
+      "source": "Executive record · Transmantein, 2014–2017",
+      "keywords": ["new business", "project management", "2014", "2017", "200%", "two years"],
+      "answer": "As Transmantein New Business Development and Project Management Director (2014–2017), Jaime increased sales by 200% in two years."
+    },
+    {
+      "id": "vitro",
+      "source": "Executive record · Industria del Alcali (Vitro), 2000–2009",
+      "keywords": ["vitro", "alcali", "soda ash", "calcium", "chloride", "sludge", "fluidized", "plants", "24 m", "88 m", "logistics", "700"],
+      "answer": "As Soda Ash and Derivatives Business Unit Head at Industria del Alcali (Vitro), 2000–2009, Jaime led calcium chloride sludge recovery in two fluidized-bed plants: USD $24 M invested and about USD $88 M/yr sales. His record includes USD $700 K/yr logistics savings."
+    },
+    {
+      "id": "founder",
+      "source": "Executive record · Transmantein founding",
+      "keywords": ["founded transmantein", "founder", "july", "2005", "founding"],
+      "answer": "Jaime founded Transmantein in July 2005 while holding senior roles elsewhere."
+    },
+    {
+      "id": "education",
+      "source": "Education · Degrees",
+      "keywords": ["education", "degree", "qualifications", "mba", "thunderbird", "asu", "mimla", "egade", "b.sc", "bachelor", "chemical and systems", "environmental processes", "sustainable technologies", "1998", "2008"],
+      "answer": "Global MBA, Thunderbird School of Global Management (ASU), 2008; Master of International Management for Latin America (MIMLA), EGADE Business School, 2008; B.Sc. Chemical and Systems Engineering, Tecnologico de Monterrey, 1998, with a minor in Environmental Processes (now Sustainable Technologies)."
+    },
+    {
+      "id": "phd",
+      "source": "Education · Doctoral admission",
+      "keywords": ["phd", "ph.d", "doctorate", "doctoral", "finance", "scholarship", "excellence"],
+      "answer": "Jaime was admitted to the PhD in Finance at Tec de Monterrey with a 100% Excellence Scholarship. This states admission, not completion of a PhD."
+    },
+    {
+      "id": "languages",
+      "source": "Executive profile · Languages",
+      "keywords": ["languages", "language", "speak", "english", "spanish", "german", "french", "fluency", "native", "italian language"],
+      "answer": "English and Spanish: native. Italian, German and French: professional working level."
+    },
+    {
+      "id": "contact",
+      "source": "Contact · Verified channels",
+      "keywords": ["contact", "email", "reach", "linkedin", "handshake"],
+      "answer": "Email: jayalam@global.t-bird.edu. LinkedIn: https://www.linkedin.com/in/jayalam/ . Handshake: https://app.joinhandshake.com/profiles/jayalam ."
+    }
+  ]
+}
